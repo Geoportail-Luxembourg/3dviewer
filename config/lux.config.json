@@ -650,6 +650,14 @@
       "entry": "plugins/@geoportallux/lux-3dviewer-plugin-statesync/index.js"
     },
     {
+      "name": "@geoportallux/lux-3dviewer-plugin-feature-info",
+      "entry": "plugins/@geoportallux/lux-3dviewer-plugin-feature-info/index.js",
+      "credentials": "same-origin",
+      "luxGetInfoUrl": "https://map.geoportail.lu/getfeatureinfo",
+      "luxLocalesUrl": "https://map.geoportail.lu/assets/locales",
+      "geoportalUrl": "https://map.geoportail.lu/"
+    },
+    {
       "name": "@geoportallux/lux-3dviewer-plugin-layer-manager",
       "entry": "plugins/@geoportallux/lux-3dviewer-plugin-layer-manager/index.js"
     },
