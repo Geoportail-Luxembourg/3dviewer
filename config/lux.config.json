@@ -726,7 +726,7 @@
       "entry": "plugins/@geoportallux/lux-3dviewer-plugin-back-to-2d-portal/index.js",
       "pathTo2dGeoportal": "https://map.geoportail.lu/",
       "tabId": "lux2d",
-      "pathToPrintPortal": "https://3dprint.geoportail.lu/commande",
+      "pathToPrintPortal": "",
       "tabIdPrint": "luxprint"
     },
     {
